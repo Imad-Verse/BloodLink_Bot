@@ -1,0 +1,27 @@
+# Environment Variables
+.env
+
+# Database
+*.db
+backups/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Logs
+*.log
+logs/
+
+# IDEs
+.vscode/
+.idea/
+
+# Scratch Files
+Gemini_Generated_Image_*.png

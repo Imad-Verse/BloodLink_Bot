@@ -1,0 +1,60 @@
+# States for ConversationHandler
+
+(
+    LANGUAGE_SELECT,
+    ROLE_SELECT,
+    
+    # Donor Registration
+    DONOR_INTRO,
+    DONOR_PHONE,
+    DONOR_COUNTRY,
+    DONOR_STATE,
+    DONOR_CITY,
+    DONOR_BLOOD,
+    DONOR_PRIVACY,
+    DONOR_CONFIRM,
+
+    # Seeker Flow
+    SEEKER_INTRO,
+    SEEKER_BLOOD,
+    SEEKER_COUNTRY,
+    SEEKER_STATE,
+    SEEKER_CITY,
+
+    # Main Menu
+    MAIN_MENU,
+    MY_ACCOUNT,
+) = range(17)
+
+(
+    DONATION_REST_PERIOD,
+    URGENT_BLOOD,
+    URGENT_DETAILS,
+    URGENT_LOCATION,
+    VOLUNTEER_LOCATION,
+    AI_CHAT,
+) = range(20, 26)
+
+    # Admin Flow
+ADMIN_PANEL = 30
+ADMIN_BROADCAST = 31
+ADMIN_BAN = 32
+
+# Edit Profile
+EDIT_MENU = 40
+EDIT_PHONE = 41
+EDIT_BLOOD = 42
+EDIT_PRIVACY = 43
+EDIT_DND = 44
+
+# Urgent Request Flow
+URGENT_BLOOD = 45
+URGENT_DETAILS = 46
+    
+(
+    # Location Picker
+    LOC_SELECT_STATE,
+    LOC_SELECT_DAIRA,
+    LOC_SELECT_CITY,
+    LOC_SEARCH_STATE,
+) = range(50, 54)

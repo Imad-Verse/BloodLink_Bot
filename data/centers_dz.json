@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "name_ar": "مركز حقن الدم - مستشفى مصطفى باشا",
+        "name_en": "Blood Transfusion Center - Mustafa Pasha Hospital",
+        "name_fr": "Centre de Transfusion Sanguine - Hôpital Mustapha Pacha",
+        "state_id": 16,
+        "city_ar": "الجزائر الوسطى",
+        "phone": "021235555",
+        "map_url": "https://maps.app.goo.gl/example1"
+    },
+    {
+        "id": 2,
+        "name_ar": "الوكالة الوطنية للدم",
+        "name_en": "National Blood Agency",
+        "name_fr": "Agence Nationale du Sang",
+        "state_id": 16,
+        "city_ar": "قاريدي القبة",
+        "phone": "021236666",
+        "map_url": "https://maps.app.goo.gl/example2"
+    },
+    {
+        "id": 3,
+        "name_ar": "مركز حقن الدم - المركز الاستشفائي الجامعي وهران",
+        "name_en": "Blood Transfusion Center - CHU Oran",
+        "name_fr": "CTS - CHU Oran",
+        "state_id": 31,
+        "city_ar": "وهران",
+        "phone": "041411111",
+        "map_url": "https://maps.app.goo.gl/example3"
+    },
+    {
+        "id": 4,
+        "name_ar": "مركز حقن الدم - مستشفى ابن باديس",
+        "name_en": "Blood Transfusion Center - Ben Badis Hospital",
+        "name_fr": "CTS - CHU Ben Badis",
+        "state_id": 25,
+        "city_ar": "قسنطينة",
+        "phone": "031313131",
+        "map_url": "https://maps.app.goo.gl/example4"
+    }
+]
